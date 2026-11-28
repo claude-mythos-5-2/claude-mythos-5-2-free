@@ -1,0 +1,4 @@
+[access]
+model = "claude-mythos-5-2"
+retention_days = 30
+max_output_tokens = 128000
